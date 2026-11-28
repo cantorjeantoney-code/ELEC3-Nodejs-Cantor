@@ -1,0 +1,3 @@
+N6 ANSWERS — rewrite or personalize in your own words before submission.
+
+Middleware is a function that runs while the server is processing an incoming request. It can inspect or change request and response information, perform a task, and then pass control to the next step. Middleware runs before the final route handler when it is registered in that order. In this project, the logger middleware records the HTTP method, URL, and date/time for each request. The JSON header middleware sets the response Content-Type to application/json. Calling next() allows processing to continue to the next middleware or route handler. This makes shared request-processing tasks reusable instead of repeating them in every route.

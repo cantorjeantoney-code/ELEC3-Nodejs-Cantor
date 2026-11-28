@@ -1,0 +1,23 @@
+### GET - Display Students
+GET http://localhost:8001/api/students
+
+### POST - Add Student
+POST http://localhost:8001/api/students
+Content-Type: application/json
+
+{
+    "name": "Juan Dela Cruz",
+    "course": "BSIT"
+}
+
+### PUT - Update Student
+PUT http://localhost:8001/api/students/4
+Content-Type: application/json
+
+{
+    "name": "Juan Dela Cruz Updated",
+    "course": "BSCS"
+}
+
+### DELETE - Remove Student
+DELETE http://localhost:8001/api/students/4

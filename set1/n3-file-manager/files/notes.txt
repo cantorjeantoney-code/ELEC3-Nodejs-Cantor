@@ -1,0 +1,2 @@
+Hello from the file manager.
+This is my updated note.

@@ -1,0 +1,13 @@
+N1 ANSWERS — replace or revise these explanations in your own words.
+
+1. name: The package's project identifier.
+2. version: The current version number of the project.
+3. description: A short explanation of what the project does.
+4. main: The entry JavaScript file used as the package's main module.
+5. scripts: Named commands that can be run with npm, such as npm start.
+6. dependencies: Packages required for the application to run.
+7. devDependencies: Packages used mainly while developing or testing the project.
+8. node_modules: The directory where npm installs package files. It is normally not submitted because it can be recreated from package.json and package-lock.json using npm install, and it can be very large.
+
+Before submission: run `npm install`, then `npm start`; include your own screenshots.
+c:\Users\Mai\Downloads\N1_answers.docx
