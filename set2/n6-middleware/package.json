@@ -1,0 +1,7 @@
+{
+  "name": "n6-middleware",
+  "version": "1.0.0",
+  "description": "REST API extended with middleware",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" }
+}
