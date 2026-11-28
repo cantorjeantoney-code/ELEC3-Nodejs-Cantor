@@ -1,0 +1,7 @@
+{
+  "name": "n4-server",
+  "version": "1.0.0",
+  "description": "Basic HTTP server activity",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" }
+}

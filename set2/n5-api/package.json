@@ -1,0 +1,7 @@
+{
+  "name": "n5-api",
+  "version": "1.0.0",
+  "description": "REST-style students API",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" }
+}
