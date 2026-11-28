@@ -1,0 +1,7 @@
+{
+  "name": "n3-file-manager",
+  "version": "1.0.0",
+  "description": "Command-line file manager using fs and path",
+  "main": "index.js",
+  "scripts": { "start": "node index.js" }
+}

@@ -1,0 +1,7 @@
+
+{
+  "name": "n2-calculator",
+  "version": "1.0.0",
+  "description": "N2 Calculator using custom modules",
+  "main": "index.js"
+}
